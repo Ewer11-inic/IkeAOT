@@ -1,0 +1,44 @@
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+#explorar img {
+    width: 100%;
+    max-width: 500px;
+    height: 250px;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+#titas img {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: 280px;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+#explorar img {
+    width: 100%;
+    max-width: 500px;
+    height: 250px;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+#titas img {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: 280px;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
